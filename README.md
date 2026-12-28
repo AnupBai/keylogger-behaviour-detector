@@ -89,6 +89,12 @@ sudo apt install python3-tk
 ```
 </details>
 
+## 📸 Sample run
+
+![Detector output in Windows PowerShell, showing deprecation warnings and two suspicious strings](screenshots/detector-output.png)
+
+The last two lines are the detector's findings. The lines above them are deprecation warnings.
+
 ## 🎯 Will it get flagged?
 
 Guess first, then click.
