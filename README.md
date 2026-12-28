@@ -55,6 +55,8 @@ git clone https://github.com/AnupBai/keylogger-behaviour-detector.git
 cd keylogger-behaviour-detector
 ```
 
+> 🪟 **On Windows?** Use `python` in place of `python3`, and `type keystrokes.txt` in place of `cat keystrokes.txt`.
+
 **Step 1: run the detector**
 
 ```bash
